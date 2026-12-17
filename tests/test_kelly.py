@@ -6,7 +6,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from kelly_optimizer import AssetOpportunity, allocate_portfolio, kelly_fraction  # noqa: E402
+from kelly_optimizer import AssetOpportunity, allocate_portfolio, kelly_fraction
 
 
 def test_kelly_positive_edge_full():
